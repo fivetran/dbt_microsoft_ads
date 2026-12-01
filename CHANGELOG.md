@@ -1,4 +1,4 @@
-# dbt_microsoft_ads v1.5.0
+# dbt_microsoft_ads v1.5.0-a1
 
 [PR #68](https://github.com/fivetran/dbt_microsoft_ads/pull/68) includes the following updates:
 
